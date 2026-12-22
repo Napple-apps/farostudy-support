@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soporte — FaroStudy / Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f1ea;
+      --surface: #fbf9f3;
+      --surface-2: #ede8dc;
+      --border: #d9d2c4;
+      --rule: #211d18;
+      --text: #211d18;
+      --muted: #5c554c;
+      --accent: #b34724;
+      --accent-ink: #fbf9f3;
+      --font-serif: Georgia, "Cambria", "Times New Roman", serif;
+      --font-ui: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-mono: "Cascadia Mono", Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --surface: #1e1c19;
+        --surface-2: #272420;
+        --border: #36322c;
+        --rule: #e6dfd5;
+        --text: #eae4dc;
+        --muted: #a69d90;
+        --accent: #cf7a4a;
+        --accent-ink: #171614;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-ui);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 36px 18px 72px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 36px 40px;
+    }
+    .header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 2px solid var(--rule);
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      font-size: 0.9rem;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .lang-nav a:hover { text-decoration: underline; }
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      margin: 26px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.02rem;
+      margin: 18px 0 6px;
+      color: var(--text);
+    }
+    p { margin: 0 0 10px; }
+    ul { margin: 6px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .cta-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 18px 20px;
+      margin: 18px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 2px;
+    }
+    .btn:hover { opacity: 0.92; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 1px 6px;
+    }
+    a { color: var(--accent); }
+    hr {
+      border: none;
+      border-top: 2px solid var(--rule);
+      margin: 34px 0;
+      opacity: 0.7;
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="header-row">
+      <h1>Soporte — FaroStudy</h1>
+      <nav class="lang-nav" aria-label="Idioma / Language">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+        <a href="./privacy.html">Privacidad / Privacy</a>
+      </nav>
+    </div>
+
+    <section id="es">
+      <h2>Español</h2>
+      <p>¿Encontraste un error, tienes una sugerencia o necesitas ayuda con <strong>FaroStudy</strong>? Puedes escribirnos de forma rápida y directa:</p>
+
+      <div class="cta-box">
+        <div>
+          <strong>Formulario de soporte y sugerencias</strong><br />
+          <span style="color: var(--muted); font-size: 0.92rem;">La vía más rápida para reportar errores o proponer mejoras.</span>
+        </div>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfmtUpY-vrhmhjJ-Gg75SU_rtcNiFrZssyE4ZOJGuiEQX6S7w/viewform" target="_blank" rel="noopener noreferrer">Abrir formulario</a>
+      </div>
+
+      <p>También puedes escribir por correo electrónico a: <a href="mailto:farostudyapp@outlook.com"><code>farostudyapp@outlook.com</code></a>.</p>
+
+      <h3>Preguntas frecuentes</h3>
+      <ul>
+        <li><strong>¿Dónde se guardan mis datos?</strong> Todo se almacena 100% de forma local en tu PC dentro de <code>%LOCALAPPDATA%\FaroStudy\data</code>. Nunca subimos tus datos a internet.</li>
+        <li><strong>¿Cómo hago un respaldo o cambio de equipo?</strong> Ve a <em>Configuración → Perfiles y Datos → Exportar respaldo (.zip)</em> e impórtalo luego en tu nuevo equipo.</li>
+        <li><strong>¿Cómo se actualiza la versión de Microsoft Store?</strong> Automáticamente desde Microsoft Store, conservando todos tus perfiles y sesiones intactos.</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h2>English</h2>
+      <p>Found a bug, have a feature idea, or need help with <strong>FaroStudy</strong>? Reach out directly:</p>
+
+      <div class="cta-box">
+        <div>
+          <strong>Support &amp; Feedback Form</strong><br />
+          <span style="color: var(--muted); font-size: 0.92rem;">The fastest way to report bugs or suggest improvements.</span>
+        </div>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfmtUpY-vrhmhjJ-Gg75SU_rtcNiFrZssyE4ZOJGuiEQX6S7w/viewform" target="_blank" rel="noopener noreferrer">Open form</a>
+      </div>
+
+      <p>You can also email us at: <a href="mailto:farostudyapp@outlook.com"><code>farostudyapp@outlook.com</code></a>.</p>
+
+      <h3>Frequently Asked Questions</h3>
+      <ul>
+        <li><strong>Where is my data stored?</strong> Everything is stored 100% locally on your PC inside <code>%LOCALAPPDATA%\FaroStudy\data</code>. Nothing is ever uploaded.</li>
+        <li><strong>How do I back up or move to another PC?</strong> Go to <em>Settings → Profiles &amp; Data → Export backup (.zip)</em> and import it on your new PC.</li>
+        <li><strong>How do updates work?</strong> Microsoft Store installs updates automatically while keeping all your local profiles and study history intact.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
